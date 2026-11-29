@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DPC GMNI Wonosobo - Pejuang Pemikir, Pemikir Pejuang</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gmniRed: '#DC2626',
+                        gmniDarkRed: '#991B1B',
+                        gmniGold: '#D97706',
+                        gmniDark: '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts Playfair Display & Inter for luxurious yet authoritative typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&amp;display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif; }
+        .hero-bg-blur {
+            filter: blur(2px) brightness(0.65);
+            transform: scale(1.03);
+            transition: background-image 0.7s ease-in-out;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Scroll Reveal Animation (Bottom to Top) */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Scroll Progress Bar */
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #DC2626, #D97706);
+            z-index: 60;
+            width: 0%;
+            transition: width 0.1s ease-out;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.-bottom-10{bottom:-2.5rem}.-right-10{right:-2.5rem}.bottom-0{bottom:0px}.bottom-6{bottom:1.5rem}.left-0{left:0px}.left-1\/2{left:50%}.right-0{right:0px}.right-3{right:0.75rem}.right-4{right:1rem}.right-6{right:1.5rem}.top-0{top:0px}.top-1\/2{top:50%}.top-4{top:1rem}.top-6{top:1.5rem}.bottom-3{bottom:0.75rem}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-10{margin-bottom:2.5rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-1{margin-top:0.25rem}.mt-12{margin-top:3rem}.mt-16{margin-top:4rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.ml-2{margin-left:0.5rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-11{height:2.75rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-20{height:5rem}.h-3{height:0.75rem}.h-44{height:11rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-10{height:2.5rem}.h-full{height:100%}.min-h-\[250px\]{min-height:250px}.min-h-\[90vh\]{min-height:90vh}.w-11{width:2.75rem}.w-14{width:3.5rem}.w-16{width:4rem}.w-20{width:5rem}.w-3{width:0.75rem}.w-44{width:11rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-80{width:20rem}.w-full{width:100%}.w-10{width:2.5rem}.w-64{width:16rem}.min-w-\[140px\]{min-width:140px}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.flex-shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-full{--tw-translate-x:100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-95{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-grab{cursor:grab}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.snap-x{scroll-snap-type:x var(--tw-scroll-snap-strictness)}.snap-mandatory{--tw-scroll-snap-strictness:mandatory}.snap-center{scroll-snap-align:center}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-2{gap:0.5rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.scroll-smooth{scroll-behavior:smooth}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-r-2xl{border-top-right-radius:1rem;border-bottom-right-radius:1rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-gmniGold{--tw-border-opacity:1;border-color:rgb(217 119 6 / var(--tw-border-opacity, 1))}.border-gmniGold\/40{border-color:rgb(217 119 6 / 0.4)}.border-gmniGold\/50{border-color:rgb(217 119 6 / 0.5)}.border-gmniRed{--tw-border-opacity:1;border-color:rgb(220 38 38 / var(--tw-border-opacity, 1))}.border-gmniRed\/30{border-color:rgb(220 38 38 / 0.3)}.border-gmniRed\/40{border-color:rgb(220 38 38 / 0.4)}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.border-gray-700\/60{border-color:rgb(55 65 81 / 0.6)}.border-gray-800{--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.border-gray-700\/80{border-color:rgb(55 65 81 / 0.8)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-black\/70{background-color:rgb(0 0 0 / 0.7)}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.bg-gmniGold{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-gmniGold\/20{background-color:rgb(217 119 6 / 0.2)}.bg-gmniRed{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-gmniRed\/20{background-color:rgb(220 38 38 / 0.2)}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gray-800\/50{background-color:rgb(31 41 55 / 0.5)}.bg-gray-800\/60{background-color:rgb(31 41 55 / 0.6)}.bg-gray-800\/80{background-color:rgb(31 41 55 / 0.8)}.bg-gray-800\/90{background-color:rgb(31 41 55 / 0.9)}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-gray-900\/50{background-color:rgb(17 24 39 / 0.5)}.bg-gray-900\/90{background-color:rgb(17 24 39 / 0.9)}.bg-gray-950{--tw-bg-opacity:1;background-color:rgb(3 7 18 / var(--tw-bg-opacity, 1))}.bg-green-500{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-gray-900\/60{background-color:rgb(17 24 39 / 0.6)}.bg-gmniGold\/10{background-color:rgb(217 119 6 / 0.1)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-gmniGold{--tw-gradient-from:#D97706 var(--tw-gradient-from-position);--tw-gradient-to:rgb(217 119 6 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-gmniRed\/10{--tw-gradient-from:rgb(220 38 38 / 0.1) var(--tw-gradient-from-position);--tw-gradient-to:rgb(220 38 38 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-gray-800{--tw-gradient-from:#1f2937 var(--tw-gradient-from-position);--tw-gradient-to:rgb(31 41 55 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-gray-950{--tw-gradient-from:#030712 var(--tw-gradient-from-position);--tw-gradient-to:rgb(3 7 18 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-black\/80{--tw-gradient-from:rgb(0 0 0 / 0.8) var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 0 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-gray-950\/60{--tw-gradient-to:rgb(3 7 18 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(3 7 18 / 0.6) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-transparent{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), transparent var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-600{--tw-gradient-to:#d97706 var(--tw-gradient-to-position)}.to-gray-900{--tw-gradient-to:#111827 var(--tw-gradient-to-position)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.bg-cover{background-size:cover}.bg-center{background-position:center}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.p-5{padding:1.25rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-8{padding-top:2rem;padding-bottom:2rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.pb-4{padding-bottom:1rem}.pr-12{padding-right:3rem}.pt-16{padding-top:4rem}.pt-20{padding-top:5rem}.pl-5{padding-left:1.25rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-9xl{font-size:8rem;line-height:1}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-light{font-weight:300}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-gmniGold{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-gmniRed{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-gmniRed\/20{color:rgb(220 38 38 / 0.2)}.text-gray-100{--tw-text-opacity:1;color:rgb(243 244 246 / var(--tw-text-opacity, 1))}.text-gray-200{--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-800\/30{color:rgb(31 41 55 / 0.3)}.text-gray-950{--tw-text-opacity:1;color:rgb(3 7 18 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-red-400{--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-40{opacity:0.4}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.drop-shadow{--tw-drop-shadow:drop-shadow(0 1px 2px rgb(0 0 0 / 0.1)) drop-shadow(0 1px 1px rgb(0 0 0 / 0.06));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.drop-shadow-lg{--tw-drop-shadow:drop-shadow(0 10px 8px rgb(0 0 0 / 0.04)) drop-shadow(0 4px 3px rgb(0 0 0 / 0.1));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.ease-in-out{transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1)}.selection\:bg-gmniRed *::selection{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-gmniRed::selection{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:-translate-y-0\.5:hover{--tw-translate-y:-0.125rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-gmniGold:hover{--tw-border-opacity:1;border-color:rgb(217 119 6 / var(--tw-border-opacity, 1))}.hover\:bg-amber-500:hover{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-600:hover{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-700:hover{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-800:hover{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.hover\:bg-red-700:hover{--tw-bg-opacity:1;background-color:rgb(185 28 28 / var(--tw-bg-opacity, 1))}.hover\:from-amber-600:hover{--tw-gradient-from:#d97706 var(--tw-gradient-from-position);--tw-gradient-to:rgb(217 119 6 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-amber-700:hover{--tw-gradient-to:#b45309 var(--tw-gradient-to-position)}.hover\:text-gmniGold:hover{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-red-300:hover{--tw-text-opacity:1;color:rgb(252 165 165 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:border-gmniGold:focus{--tw-border-opacity:1;border-color:rgb(217 119 6 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:cursor-grabbing:active{cursor:grabbing}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:opacity-20{opacity:0.2}@media (min-width: 640px){.sm\:h-52{height:13rem}.sm\:w-96{width:24rem}.sm\:w-80{width:20rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:gap-4{gap:1rem}.sm\:p-10{padding:2.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:pt-20{padding-top:5rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-6xl{font-size:3.75rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:text-7xl{font-size:4.5rem;line-height:1}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="bg-gray-900 text-gray-100 antialiased selection:bg-gmniRed selection:text-white">
+
+    <!-- TOP SCROLL PROGRESS INDICATOR -->
+    <div id="scroll-progress"></div>
+
+    <!-- TOP NAVIGATION BAR -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-gray-900/90 backdrop-blur-md border-b border-gray-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Left Brand -->
+            <div class="flex items-center space-x-3 cursor-pointer" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <img id="nav-logo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/LOGO_GMNI_PNG.png/500px-LOGO_GMNI_PNG.png" alt="Logo GMNI" class="w-11 h-11 object-contain drop-shadow">
+                <div>
+                    <h1 class="font-extrabold text-base sm:text-lg tracking-wider text-white">DPC GMNI WONOSOBO</h1>
+                    <p class="text-xs text-gmniGold font-medium">Pejuang Pemikir • Pemikir Pejuang</p>
+                </div>
+            </div>
+
+            <!-- Right Controls (Admin Icon & Menu Toggle) -->
+            <div class="flex items-center space-x-4">
+                <button onclick="openAdminModal()" title="Admin Login / Mode Edit" class="p-2.5 rounded-full bg-gray-800 hover:bg-gray-700 text-gmniGold hover:text-white transition shadow-md border border-gray-700">
+                    <i class="fa-solid fa-user-shield text-lg"></i>
+                </button>
+                <button onclick="toggleDrawer()" title="Buka Menu" class="p-2.5 rounded-full bg-gmniRed hover:bg-red-700 text-white transition shadow-lg flex items-center justify-center w-11 h-11">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- RIGHT-TO-CENTER SLIDE-OUT DRAWER -->
+    <div id="drawer-backdrop" onclick="toggleDrawer()" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 opacity-0 pointer-events-none transition-opacity duration-300"></div>
+    <div id="drawer-panel" class="fixed top-0 right-0 bottom-0 w-80 sm:w-96 bg-gray-900 border-l border-gray-800 z-50 transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col shadow-2xl">
+        <div class="p-6 flex items-center justify-between border-b border-gray-800">
+            <div class="flex items-center space-x-3">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/LOGO_GMNI_PNG.png/500px-LOGO_GMNI_PNG.png" alt="Logo" class="w-8 h-8 object-contain">
+                <span class="font-bold text-lg text-white">Navigasi Utama</span>
+            </div>
+            <button onclick="toggleDrawer()" class="p-2 text-gray-400 hover:text-white rounded-lg hover:bg-gray-800 transition">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+        </div>
+        <div class="flex-1 overflow-y-auto p-6 space-y-4">
+            <a href="#tentang" onclick="toggleDrawer()" class="flex items-center space-x-3 p-3 rounded-xl bg-gray-800/50 hover:bg-gray-800 text-gray-200 hover:text-gmniGold transition">
+                <i class="fa-solid fa-book-open text-gmniGold w-6"></i>
+                <span class="font-medium">Tentang Kami &amp; Ideologi</span>
+            </a>
+            <a href="#sejarah" onclick="toggleDrawer()" class="flex items-center space-x-3 p-3 rounded-xl bg-gray-800/50 hover:bg-gray-800 text-gray-200 hover:text-gmniGold transition">
+                <i class="fa-solid fa-landmark text-gmniGold w-6"></i>
+                <span class="font-medium">Sejarah &amp; Profil</span>
+            </a>
+            <a href="#visimisi" onclick="toggleDrawer()" class="flex items-center space-x-3 p-3 rounded-xl bg-gray-800/50 hover:bg-gray-800 text-gray-200 hover:text-gmniGold transition">
+                <i class="fa-solid fa-compass text-gmniGold w-6"></i>
+                <span class="font-medium">Visi &amp; Misi</span>
+            </a>
+            <a href="#program" onclick="toggleDrawer()" class="flex items-center space-x-3 p-3 rounded-xl bg-gray-800/50 hover:bg-gray-800 text-gray-200 hover:text-gmniGold transition">
+                <i class="fa-solid fa-calendar-days text-gmniGold w-6"></i>
+                <span class="font-medium">Program Kerja</span>
+            </a>
+            <a href="#struktur" onclick="toggleDrawer()" class="flex items-center space-x-3 p-3 rounded-xl bg-gray-800/50 hover:bg-gray-800 text-gray-200 hover:text-gmniGold transition">
+                <i class="fa-solid fa-sitemap text-gmniGold w-6"></i>
+                <span class="font-medium">Struktur Organisasi</span>
+            </a>
+            <a href="#aspirasi" onclick="toggleDrawer()" class="flex items-center space-x-3 p-3 rounded-xl bg-gray-800/50 hover:bg-gray-800 text-gray-200 hover:text-gmniGold transition">
+                <i class="fa-solid fa-comments text-gmniGold w-6"></i>
+                <span class="font-medium">Ruang Aspirasi &amp; FAQ</span>
+            </a>
+            <a href="#kontak" onclick="toggleDrawer()" class="flex items-center space-x-3 p-3 rounded-xl bg-gray-800/50 hover:bg-gray-800 text-gray-200 hover:text-gmniGold transition">
+                <i class="fa-solid fa-address-book text-gmniGold w-6"></i>
+                <span class="font-medium">Kontak &amp; Pendaftaran PPAB</span>
+            </a>
+        </div>
+        <div class="p-6 border-t border-gray-800 bg-gray-950">
+            <button onclick="toggleDrawer(); openAdminModal();" class="w-full py-3 px-4 bg-gradient-to-r from-gmniGold to-amber-600 hover:from-amber-600 hover:to-amber-700 text-gray-950 font-bold rounded-xl shadow-lg transition flex items-center justify-center space-x-2">
+                <i class="fa-solid fa-user-gear"></i>
+                <span>Mode Admin Editor</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="pt-20">
+
+        <!-- HERO SECTION -->
+        <section class="relative min-h-[90vh] flex flex-col justify-between overflow-hidden bg-gray-950 py-12">
+            <!-- Dynamic Background Image with subtle blur -->
+            <div id="hero-bg" class="absolute inset-0 bg-cover bg-center hero-bg-blur" style="background-image: url('https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&amp;w=1000&amp;auto=format&amp;fit=crop');"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-gray-950/60 to-transparent"></div>
+
+            <!-- Top Hero Content -->
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-16 sm:pt-20 reveal-on-scroll">
+                <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white mb-4">
+                    <span class="block text-white" data-editable="true" data-key="hero_title_1">DPC GMNI</span>
+                    <span class="block text-white drop-shadow-lg mt-1" data-editable="true" data-key="hero_title_2">Wonosobo</span>
+                </h1>
+                <p class="max-w-2xl mx-auto text-base sm:text-xl text-gray-300 font-light mb-8" data-editable="true" data-key="hero_subtitle">
+                    Wadah perjuangan kader intelektual revolusioner berlandaskan Marhaenisme di dataran tinggi Wonosobo.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#tentang" class="px-8 py-3.5 bg-gmniRed hover:bg-red-700 text-white font-bold rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+                        Jelajahi Profil
+                    </a>
+                    <a href="#kontak" class="px-8 py-3.5 bg-gray-800/80 hover:bg-gray-800 text-gmniGold border border-gmniGold/50 font-bold rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+                        Daftar PPAB
+                    </a>
+                </div>
+            </div>
+
+            <!-- Interactive Quote & Quick Stats Strip -->
+            <div class="relative z-10 max-w-5xl mx-auto px-4 mt-10 w-full reveal-on-scroll">
+                <div class="bg-gray-900/75 backdrop-blur-md border border-gray-800 rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row items-center justify-between gap-4 shadow-xl">
+                    <div class="flex items-center space-x-3 text-left flex-1">
+                        <span class="w-9 h-9 rounded-xl bg-gmniRed/20 border border-gmniRed/40 text-gmniGold flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </span>
+                        <div>
+                            <p id="marhaen-quote-text" class="text-xs sm:text-sm text-gray-200 italic transition-opacity duration-500">
+                                "Berikan aku 1.000 orang tua, niscaya akan kucabut Semeru dari akarnya. Berikan aku 10 pemuda, niscaya akan kuguncangkan dunia."
+                            </p>
+                            <span id="marhaen-quote-author" class="text-[11px] text-gmniGold font-semibold block mt-0.5">— Bung Karno</span>
+                        </div>
+                    </div>
+                    <button onclick="nextQuote()" title="Ganti Kutipan Perjuangan" class="px-3.5 py-2 rounded-xl bg-gray-800 hover:bg-gray-700 text-xs text-gmniGold font-semibold border border-gray-700 transition flex items-center space-x-1.5 flex-shrink-0">
+                        <i class="fa-solid fa-rotate"></i>
+                        <span>Kutipan Lain</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Bottom Interactive Smooth Carousel -->
+            <div class="relative z-10 mt-10 w-full max-w-7xl mx-auto px-4 reveal-on-scroll">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-sm font-semibold uppercase tracking-wider text-gray-400 flex items-center space-x-2">
+                        <i class="fa-solid fa-images text-gmniGold"></i>
+                        <span>Galeri Aktivitas Pergerakan</span>
+                    </h3>
+                    <div class="flex space-x-2">
+                        <button onclick="scrollCarousel(-1)" class="w-8 h-8 rounded-full bg-gray-800 hover:bg-gray-700 text-white flex items-center justify-center border border-gray-700 transition">
+                            <i class="fa-solid fa-chevron-left text-xs"></i>
+                        </button>
+                        <button onclick="scrollCarousel(1)" class="w-8 h-8 rounded-full bg-gray-800 hover:bg-gray-700 text-white flex items-center justify-center border border-gray-700 transition">
+                            <i class="fa-solid fa-chevron-right text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+                <div id="hero-carousel" class="flex space-x-4 overflow-x-auto no-scrollbar pb-4 snap-x snap-mandatory cursor-grab active:cursor-grabbing">
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE METRICS BANNER -->
+        <section class="py-10 bg-gray-950 border-t border-gray-800/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+                    <div class="bg-gray-900/90 p-5 rounded-2xl border border-gray-800 text-center reveal-on-scroll hover:border-gmniGold/50 transition">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-gmniGold mb-1" data-editable="true" data-key="stat_1_val">3+</div>
+                        <div class="text-xs sm:text-sm text-gray-400 font-medium" data-editable="true" data-key="stat_1_label">Komisariat Aktif (DPK)</div>
+                    </div>
+                    <div class="bg-gray-900/90 p-5 rounded-2xl border border-gray-800 text-center reveal-on-scroll hover:border-gmniGold/50 transition">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1" data-editable="true" data-key="stat_2_val">5</div>
+                        <div class="text-xs sm:text-sm text-gray-400 font-medium" data-editable="true" data-key="stat_2_label">Azas Pancalogi GMNI</div>
+                    </div>
+                    <div class="bg-gray-900/90 p-5 rounded-2xl border border-gray-800 text-center reveal-on-scroll hover:border-gmniGold/50 transition">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-gmniRed mb-1" data-editable="true" data-key="stat_3_val">1954</div>
+                        <div class="text-xs sm:text-sm text-gray-400 font-medium" data-editable="true" data-key="stat_3_label">Tahun Kelahiran GMNI</div>
+                    </div>
+                    <div class="bg-gray-900/90 p-5 rounded-2xl border border-gray-800 text-center reveal-on-scroll hover:border-gmniGold/50 transition">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-gmniGold mb-1" data-editable="true" data-key="stat_4_val">100%</div>
+                        <div class="text-xs sm:text-sm text-gray-400 font-medium" data-editable="true" data-key="stat_4_label">Berpihak Kaum Marhaen</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1. TENTANG KAMI & IDEOLOGI -->
+        <section id="tentang" class="py-20 bg-gray-900 border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4" data-editable="true" data-key="about_heading">Tentang Kami &amp; Ideologi</h2>
+                    <div class="w-20 h-1 bg-gmniRed mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                    <div class="space-y-6 reveal-on-scroll">
+                        <div class="p-8 bg-gray-800/60 rounded-2xl border border-gray-700 shadow-xl relative group">
+                            <div class="absolute top-4 right-4 text-gmniRed/20 text-5xl font-black">“</div>
+                            <h3 class="text-2xl font-bold text-gmniGold mb-3" data-editable="true" data-key="about_salute">Merdeka!</h3>
+                            <p class="text-gray-300 leading-relaxed text-base sm:text-lg mb-4" data-editable="true" data-key="about_desc_1">
+                                DPC GMNI Wonosobo adalah organisasi kader dan organisasi perjuangan yang berlandaskan Marhaenisme ajaran Bung Karno. Menjadi ruang persemaian kader, pengembangan intelektual, serta pengabdian sosial di Kabupaten Wonosobo demi mewujudkan masyarakat adil makmur.
+                            </p>
+                            <p class="text-gray-300 leading-relaxed text-base sm:text-lg" data-editable="true" data-key="about_desc_2">
+                                Berkomitmen teguh pada independensi organisasi, mengemban motto suci: <strong>"Pejuang Pemikir, Pemikir Pejuang"</strong>.
+                            </p>
+                        </div>
+                        <div class="p-6 bg-gradient-to-r from-gmniRed/10 to-transparent border-l-4 border-gmniRed rounded-r-2xl">
+                            <h4 class="font-bold text-white text-lg mb-1" data-editable="true" data-key="about_independence_title">Independensi Organisasi</h4>
+                            <p class="text-gray-300 text-sm" data-editable="true" data-key="about_independence_desc">GMNI senantiasa berdiri di atas kepribadian sendiri, berpihak kepada kaum Marhaen tanpa menjadi alat kepentingan praktis golongan tertentu.</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6 reveal-on-scroll">
+                        <div class="bg-gray-800/80 p-8 rounded-2xl border border-gray-700 shadow-xl">
+                            <h3 class="text-xl font-bold text-white mb-4 flex items-center space-x-3">
+                                <i class="fa-solid fa-shield-halved text-gmniGold"></i>
+                                <span data-editable="true" data-key="foundations_title">Pilar Analisis Gerakan (Marhaenisme)</span>
+                            </h3>
+                            <p class="text-gray-300 text-sm mb-6" data-editable="true" data-key="foundations_subtitle">Marhaenisme digunakan sebagai pisau analisis sosial dengan bersandar pada 3 pilar utama:</p>
+                            <ul class="space-y-4">
+                                <li class="flex items-start space-x-3 bg-gray-900/50 p-4 rounded-xl border border-gray-800">
+                                    <span class="flex-shrink-0 w-7 h-7 rounded-full bg-gmniRed text-white font-bold flex items-center justify-center text-sm">1</span>
+                                    <div>
+                                        <strong class="text-white block" data-editable="true" data-key="pillar_1_title">Pancasila 1 Juni 1945</strong>
+                                        <span class="text-gray-400 text-xs sm:text-sm" data-editable="true" data-key="pillar_1_desc">Pancasila sebagai philosophische grondslag bangsa Indonesia.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start space-x-3 bg-gray-900/50 p-4 rounded-xl border border-gray-800">
+                                    <span class="flex-shrink-0 w-7 h-7 rounded-full bg-gmniRed text-white font-bold flex items-center justify-center text-sm">2</span>
+                                    <div>
+                                        <strong class="text-white block" data-editable="true" data-key="pillar_2_title">UUD 1945</strong>
+                                        <span class="text-gray-400 text-xs sm:text-sm" data-editable="true" data-key="pillar_2_desc">Arah perjuangan nasional dalam mewujudkan kesejahteraan dan keadilan sosial.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start space-x-3 bg-gray-900/50 p-4 rounded-xl border border-gray-800">
+                                    <span class="flex-shrink-0 w-7 h-7 rounded-full bg-gmniRed text-white font-bold flex items-center justify-center text-sm">3</span>
+                                    <div>
+                                        <strong class="text-white block" data-editable="true" data-key="pillar_3_title">Pancalogi GMNI</strong>
+                                        <span class="text-gray-400 text-xs sm:text-sm" data-editable="true" data-key="pillar_3_desc">Pedoman sikap, watak, dan langkah juang kader GMNI dalam kehidupan berbangsa.</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pancalogi Cards -->
+                <div class="mt-16 reveal-on-scroll">
+                    <p class="text-center text-lg font-semibold text-gray-300 mb-8" data-editable="true" data-key="pancalogi_intro">Adapun pancalogi GMNI sebagai berikut:</p>
+                    <div id="pancalogi-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. SEJARAH & PROFIL -->
+        <section id="sejarah" class="py-20 bg-gray-950 border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4" data-editable="true" data-key="history_heading">Sejarah &amp; Profil Perjuangan</h2>
+                    <div class="w-20 h-1 bg-gmniRed mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- National History -->
+                    <div class="bg-gray-900 p-8 rounded-2xl border border-gray-800 shadow-xl relative overflow-hidden reveal-on-scroll">
+                        <div class="absolute -right-10 -bottom-10 text-gray-800/30 text-9xl font-bold select-none pointer-events-none">
+                            <i class="fa-solid fa-landmark"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gmniGold mb-4 flex items-center space-x-3">
+                            <i class="fa-solid fa-flag text-gmniRed"></i>
+                            <span data-editable="true" data-key="history_national_title">Sejarah Singkat GMNI Nasional</span>
+                        </h3>
+                        <p class="text-gray-300 leading-relaxed text-sm sm:text-base mb-4" data-editable="true" data-key="history_national_desc1">
+                            GMNI didirikan secara resmi pada Kongres I di Surabaya tanggal 23 Maret 1954. Kelahiran GMNI merupakan hasil fusi atau peleburan dari tiga organisasi mahasiswa nasionalis sebelumnya: Gerakan Mahasiswa Marhaenis (GMM) di Yogyakarta, Gerakan Mahasiswa Merdeka (GMM) di Surabaya, dan Gerakan Mahasiswa Demokrat Indonesia (GMDI) di Jakarta.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed text-sm sm:text-base" data-editable="true" data-key="history_national_desc2">
+                            Peleburan ini disatukan oleh kesamaan azas, ideologi, dan tujuan untuk menyatukan seluruh elemen mahasiswa nasionalis revolusioner dalam wadah tunggal demi mengisi kemerdekaan Republik Indonesia.
+                        </p>
+                    </div>
+
+                    <!-- Wonosobo History -->
+                    <div class="bg-gray-900 p-8 rounded-2xl border border-gray-800 shadow-xl relative overflow-hidden reveal-on-scroll">
+                        <div class="absolute -right-10 -bottom-10 text-gray-800/30 text-9xl font-bold select-none pointer-events-none">
+                            <i class="fa-solid fa-mountain"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gmniGold mb-4 flex items-center space-x-3">
+                            <i class="fa-solid fa-seedling text-gmniRed"></i>
+                            <span data-editable="true" data-key="history_local_title">Sejarah DPC GMNI Wonosobo</span>
+                        </h3>
+                        <p class="text-gray-300 leading-relaxed text-sm sm:text-base mb-4" data-editable="true" data-key="history_local_desc1">
+                            Perjuangan GMNI di Kabupaten Wonosobo berakar dari kelompok-kelompok studi mahasiswa (khususnya basis UNSIQ dan kampus strategis lainnya). Berangkat dari kepedulian terhadap isu-isu kerakyatan, agraria, kawasan pegunungan, dan keadilan sosial di Wonosobo.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed text-sm sm:text-base" data-editable="true" data-key="history_local_desc2">
+                            Melalui fase panjang konsolidasi kader, status Caretaker, hingga akhirnya dikukuhkan menjadi Dewan Pimpinan Cabang (DPC) Definitif yang aktif mengawal dinamika kepemudaan dan kebijakan publik di Wonosobo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. VISI & MISI -->
+        <section id="visimisi" class="py-20 bg-gray-900 border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4" data-editable="true" data-key="vm_heading">Visi &amp; Misi DPC GMNI Wonosobo</h2>
+                    <div class="w-20 h-1 bg-gmniRed mx-auto rounded-full"></div>
+                </div>
+
+                <div class="space-y-12 max-w-4xl mx-auto">
+                    <!-- Visi Card -->
+                    <div class="bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700 shadow-2xl relative reveal-on-scroll">
+                        <h3 class="text-xl font-bold text-gmniGold mb-3 flex items-center space-x-2">
+                            <i class="fa-solid fa-bullseye text-gmniRed text-2xl"></i>
+                            <span data-editable="true" data-key="vision_card_title">Visi Organisasi</span>
+                        </h3>
+                        <p class="text-lg sm:text-xl text-white font-medium leading-relaxed italic" data-editable="true" data-key="vision_text">
+                            "Mewujudkan DPC GMNI Wonosobo sebagai Organisasi Pergerakan yang Adaptif, Solutif, dan Kolaboratif Berbasis Penguatan Ideologi serta Pengembangan Karakter Kader."
+                        </p>
+                    </div>
+
+                    <!-- Misi List -->
+                    <div class="bg-gray-800/80 p-8 rounded-2xl border border-gray-700 shadow-2xl reveal-on-scroll">
+                        <h3 class="text-xl font-bold text-white mb-6 flex items-center space-x-2">
+                            <i class="fa-solid fa-list-check text-gmniGold text-2xl"></i>
+                            <span data-editable="true" data-key="mission_card_title">Misi Organisasi</span>
+                        </h3>
+                        <div id="misi-container" class="space-y-4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PROGRAM KERJA -->
+        <section id="program" class="py-20 bg-gray-950 border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4" data-editable="true" data-key="prog_heading">Program Kerja DPC GMNI Wonosobo</h2>
+                    <div class="w-20 h-1 bg-gmniRed mx-auto rounded-full"></div>
+                </div>
+
+                <!-- Tabs Header -->
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-4 mb-10 reveal-on-scroll" id="program-tabs">
+                </div>
+
+                <!-- Tab Content Panel -->
+                <div class="bg-gray-900 border border-gray-800 p-6 sm:p-10 rounded-3xl shadow-2xl max-w-4xl mx-auto min-h-[250px] flex flex-col justify-center reveal-on-scroll">
+                    <div id="program-content" class="transition-opacity duration-300">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. STRUKTUR & BIDANG ORGANISASI -->
+        <section id="struktur" class="py-20 bg-gray-900 border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4" data-editable="true" data-key="struct_heading">Struktur Organisasi</h2>
+                    <div class="w-20 h-1 bg-gmniRed mx-auto rounded-full"></div>
+                </div>
+
+                <!-- Row 1: Ketua Cabang (1) -->
+                <div class="max-w-md mx-auto mb-10 reveal-on-scroll">
+                    <div id="struct-card-ketua" class="bg-gray-800/90 p-8 rounded-2xl border-2 border-gmniGold shadow-2xl text-center group">
+                        <div class="relative w-16 h-16 bg-gmniRed/20 text-gmniRed border border-gmniRed/30 rounded-2xl flex items-center justify-center mx-auto mb-4 text-3xl group-hover:scale-110 transition overflow-hidden">
+                            <div id="struct-icon-container-ketua" class="w-full h-full flex items-center justify-center"><i id="struct-icon-ketua" class="fa-solid fa-user-tie"></i></div>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2">Ketua Cabang</h4>
+                        <p class="text-sm text-gray-300 leading-relaxed" data-editable="true" data-key="desc_ketua">Penanggung jawab utama organisasi yang memimpin kerja kolektif dan mewakili DPC dalam berbagai kegiatan internal maupun eksternal organisasi.</p>
+                        <div id="struct-edit-btn-ketua" class="mt-4 hidden"><button onclick="editStructIcon('ketua')" class="px-2.5 py-1 bg-gmniGold text-gray-950 font-bold rounded text-xs hover:bg-amber-500"><i class="fa-solid fa-icons"></i> Ganti Icon / Gambar</button></div>
+                    </div>
+                </div>
+
+                <!-- Row 2: Sekretaris & Bendahara (2) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto mb-10">
+                    <div id="struct-card-sekretaris" class="bg-gray-800/80 p-6 rounded-2xl border border-gray-700 shadow-xl text-center group hover:border-gmniGold transition reveal-on-scroll">
+                        <div class="relative w-14 h-14 bg-gmniRed/20 text-gmniRed border border-gmniRed/30 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:scale-110 transition overflow-hidden">
+                            <div id="struct-icon-container-sekretaris" class="w-full h-full flex items-center justify-center"><i id="struct-icon-sekretaris" class="fa-solid fa-file-pen"></i></div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Sekretaris Cabang</h4>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed" data-editable="true" data-key="desc_sekretaris">Mengelola administrasi, kearsipan, persuratan, serta inventaris organisasi.</p>
+                        <div id="struct-edit-btn-sekretaris" class="mt-3 hidden"><button onclick="editStructIcon('sekretaris')" class="px-2.5 py-1 bg-gmniGold text-gray-950 font-bold rounded text-xs hover:bg-amber-500"><i class="fa-solid fa-icons"></i> Ganti Icon / Gambar</button></div>
+                    </div>
+                    <div id="struct-card-bendahara" class="bg-gray-800/80 p-6 rounded-2xl border border-gray-700 shadow-xl text-center group hover:border-gmniGold transition reveal-on-scroll">
+                        <div class="relative w-14 h-14 bg-gmniRed/20 text-gmniRed border border-gmniRed/30 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:scale-110 transition overflow-hidden">
+                            <div id="struct-icon-container-bendahara" class="w-full h-full flex items-center justify-center"><i id="struct-icon-bendahara" class="fa-solid fa-wallet"></i></div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Bendahara Cabang</h4>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed" data-editable="true" data-key="desc_bendahara">Mengelola iuran, menyusun anggaran, serta melakukan pelaporan keuangan cabang.</p>
+                        <div id="struct-edit-btn-bendahara" class="mt-3 hidden"><button onclick="editStructIcon('bendahara')" class="px-2.5 py-1 bg-gmniGold text-gray-950 font-bold rounded text-xs hover:bg-amber-500"><i class="fa-solid fa-icons"></i> Ganti Icon / Gambar</button></div>
+                    </div>
+                </div>
+
+                <!-- Row 3 & 4: Wakil Ketua Bidang (2 per row -> Organisasi, Politik, Kaderisasi, Ke-Sarinahan) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+                    <div id="struct-card-org" class="bg-gray-800/80 p-6 rounded-2xl border border-gray-700 shadow-xl text-center group hover:border-gmniGold transition reveal-on-scroll">
+                        <div class="relative w-14 h-14 bg-gmniRed/20 text-gmniRed border border-gmniRed/30 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:scale-110 transition overflow-hidden">
+                            <div id="struct-icon-container-org" class="w-full h-full flex items-center justify-center"><i id="struct-icon-org" class="fa-solid fa-sitemap"></i></div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Wakil Ketua Bidang Organisasi</h4>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed" data-editable="true" data-key="desc_org">Mengelola penataan kelembagaan, melakukan supervisi terhadap DPK, serta menjaga disiplin organisasi.</p>
+                        <div id="struct-edit-btn-org" class="mt-3 hidden"><button onclick="editStructIcon('org')" class="px-2.5 py-1 bg-gmniGold text-gray-950 font-bold rounded text-xs hover:bg-amber-500"><i class="fa-solid fa-icons"></i> Ganti Icon / Gambar</button></div>
+                    </div>
+                    <div id="struct-card-pol" class="bg-gray-800/80 p-6 rounded-2xl border border-gray-700 shadow-xl text-center group hover:border-gmniGold transition reveal-on-scroll">
+                        <div class="relative w-14 h-14 bg-gmniRed/20 text-gmniRed border border-gmniRed/30 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:scale-110 transition overflow-hidden">
+                            <div id="struct-icon-container-pol" class="w-full h-full flex items-center justify-center"><i id="struct-icon-pol" class="fa-solid fa-landmark"></i></div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Wakil Ketua Bidang Politik</h4>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed" data-editable="true" data-key="desc_pol">Mengembangkan publikasi media, penulisan wacana, serta penyebaran gagasan dan ideologi organisasi.</p>
+                        <div id="struct-edit-btn-pol" class="mt-3 hidden"><button onclick="editStructIcon('pol')" class="px-2.5 py-1 bg-gmniGold text-gray-950 font-bold rounded text-xs hover:bg-amber-500"><i class="fa-solid fa-icons"></i> Ganti Icon / Gambar</button></div>
+                    </div>
+                    <div id="struct-card-kad" class="bg-gray-800/80 p-6 rounded-2xl border border-gray-700 shadow-xl text-center group hover:border-gmniGold transition reveal-on-scroll">
+                        <div class="relative w-14 h-14 bg-gmniRed/20 text-gmniRed border border-gmniRed/30 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:scale-110 transition overflow-hidden">
+                            <div id="struct-icon-container-kad" class="w-full h-full flex items-center justify-center"><i id="struct-icon-kad" class="fa-solid fa-graduation-cap"></i></div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Wakil Ketua Bidang Kaderisasi</h4>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed" data-editable="true" data-key="desc_kad">Mengelola pelaksanaan PPAB, KTD, serta pengawasan terhadap kualitas kurikulum kaderisasi.</p>
+                        <div id="struct-edit-btn-kad" class="mt-3 hidden"><button onclick="editStructIcon('kad')" class="px-2.5 py-1 bg-gmniGold text-gray-950 font-bold rounded text-xs hover:bg-amber-500"><i class="fa-solid fa-icons"></i> Ganti Icon / Gambar</button></div>
+                    </div>
+                    <div id="struct-card-sar" class="bg-gray-800/80 p-6 rounded-2xl border border-gray-700 shadow-xl text-center group hover:border-gmniGold transition reveal-on-scroll">
+                        <div class="relative w-14 h-14 bg-gmniRed/20 text-gmniRed border border-gmniRed/30 rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl group-hover:scale-110 transition overflow-hidden">
+                            <div id="struct-icon-container-sar" class="w-full h-full flex items-center justify-center"><i id="struct-icon-sar" class="fa-solid fa-star"></i></div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2">Wakil Ketua Bidang Ke-Sarinahan</h4>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed" data-editable="true" data-key="desc_sar">Mengembangkan wacana gender dan keperempuanan serta mengorganisasi kader Sarinah.</p>
+                        <div id="struct-edit-btn-sar" class="mt-3 hidden"><button onclick="editStructIcon('sar')" class="px-2.5 py-1 bg-gmniGold text-gray-950 font-bold rounded text-xs hover:bg-amber-500"><i class="fa-solid fa-icons"></i> Ganti Icon / Gambar</button></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE FAQ & KOTAK ASPIRASI KADER -->
+        <section id="aspirasi" class="py-20 bg-gray-950 border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Tanya Jawab &amp; Kotak Aspirasi</h2>
+                    <div class="w-20 h-1 bg-gmniRed mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-6xl mx-auto">
+                    <!-- Accordion FAQ -->
+                    <div class="space-y-4 reveal-on-scroll">
+                        <h3 class="text-xl font-bold text-gmniGold mb-4 flex items-center space-x-2">
+                            <i class="fa-solid fa-circle-question text-gmniRed"></i>
+                            <span>Pertanyaan Seputar GMNI Wonosobo</span>
+                        </h3>
+                        <div class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden">
+                            <button onclick="toggleFaq(1)" class="w-full p-5 text-left font-bold text-white flex items-center justify-between hover:bg-gray-800/50 transition">
+                                <span>Apa syarat menjadi anggota GMNI Wonosobo?</span>
+                                <i id="faq-icon-1" class="fa-solid fa-chevron-down text-gmniGold text-sm transition-transform duration-300"></i>
+                            </button>
+                            <div id="faq-body-1" class="hidden px-5 pb-5 text-gray-300 text-sm leading-relaxed border-t border-gray-800/60 pt-3">
+                                Mahasiswa aktif dari perguruan tinggi manapun di Kabupaten Wonosobo yang bersedia mengikuti Pekan Penerimaan Anggota Baru (PPAB) serta berkomitmen mempelajari dan mengamalkan ideologi Marhaenisme.
+                            </div>
+                        </div>
+                        <div class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden">
+                            <button onclick="toggleFaq(2)" class="w-full p-5 text-left font-bold text-white flex items-center justify-between hover:bg-gray-800/50 transition">
+                                <span>Bagaimana jenjang kaderisasi di dalam GMNI?</span>
+                                <i id="faq-icon-2" class="fa-solid fa-chevron-down text-gmniGold text-sm transition-transform duration-300"></i>
+                            </button>
+                            <div id="faq-body-2" class="hidden px-5 pb-5 text-gray-300 text-sm leading-relaxed border-t border-gray-800/60 pt-3">
+                                Jenjang kaderisasi formal dimulai dari Pekan Penerimaan Anggota Baru (PPAB), dilanjutkan Kaderisasi Tingkat Dasar (KTD), Kaderisasi Tingkat Menengah (KTM), hingga Kaderisasi Tingkat Pelopor (KTP), dilengkapi diskusi rutin dan advokasi lapangan.
+                            </div>
+                        </div>
+                        <div class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden">
+                            <button onclick="toggleFaq(3)" class="w-full p-5 text-left font-bold text-white flex items-center justify-between hover:bg-gray-800/50 transition">
+                                <span>Apakah GMNI berafiliasi dengan partai politik?</span>
+                                <i id="faq-icon-3" class="fa-solid fa-chevron-down text-gmniGold text-sm transition-transform duration-300"></i>
+                            </button>
+                            <div id="faq-body-3" class="hidden px-5 pb-5 text-gray-300 text-sm leading-relaxed border-t border-gray-800/60 pt-3">
+                                Tidak. GMNI bersifat independen, tidak berafiliasi dengan kekuatan politik praktis manapun, dan hanya berpihak kepada kepentingan rakyat serta kaum Marhaen.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Aspiration Box -->
+                    <div class="bg-gray-900 p-8 rounded-3xl border border-gray-800 shadow-2xl reveal-on-scroll">
+                        <h3 class="text-xl font-bold text-white mb-2 flex items-center space-x-2">
+                            <i class="fa-solid fa-paper-plane text-gmniGold"></i>
+                            <span>Kirim Aspirasi atau Pesan ke DPC</span>
+                        </h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mb-6">Sampaikan gagasan, aduan isu kerakyatan Wonosobo, atau pertanyaan langsung kepada pengurus DPC GMNI Wonosobo.</p>
+                        <form onsubmit="submitAspiration(event)" class="space-y-4">
+                            <div>
+                                <input type="text" id="asp-name" required placeholder="Nama Lengkap / Komisariat (Opsional Anonim)" class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gmniGold">
+                            </div>
+                            <div>
+                                <select id="asp-topic" class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-sm text-gray-200 focus:outline-none focus:border-gmniGold">
+                                    <option value="Pendaftaran PPAB">Informasi Pendaftaran PPAB</option>
+                                    <option value="Isu & Advokasi Rakyat">Laporan Isu Sosial &amp; Advokasi Wonosobo</option>
+                                    <option value="Kolaborasi Kegiatan">Ajakan Kolaborasi / Diskusi Publik</option>
+                                    <option value="Aspirasi Kader">Aspirasi Internal Kader</option>
+                                </select>
+                            </div>
+                            <div>
+                                <textarea id="asp-message" rows="3" required placeholder="Tuliskan pesan atau gagasan perjuangan Anda..." class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gmniGold"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3.5 bg-gradient-to-r from-gmniRed to-red-700 hover:from-red-700 hover:to-red-800 text-white font-bold rounded-xl shadow-lg transition flex items-center justify-center space-x-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Kirim Aspirasi Sekarang</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. KONTAK & INFORMASI (PPAB & FOOTER) -->
+        <section id="kontak" class="py-20 bg-gray-900 border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4" data-editable="true" data-key="contact_heading">Pendaftaran PPAB &amp; Kontak Resmi</h2>
+                    <div class="w-20 h-1 bg-gmniRed mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start mb-16">
+                    <!-- PPAB QR & Registration -->
+                    <div class="bg-gray-950 p-8 rounded-3xl border border-gray-800 shadow-2xl flex flex-col items-center text-center reveal-on-scroll">
+                        <h3 class="text-2xl font-bold text-white mb-2" data-editable="true" data-key="ppab_title">Pekan Penerimaan Anggota Baru (PPAB)</h3>
+                        <p class="text-gray-300 text-sm mb-6" data-editable="true" data-key="ppab_desc">Scan QR Code di bawah atau klik tombol tautan untuk mendaftarkan diri menjadi kader Marhaenis GMNI Wonosobo.</p>
+                        
+                        <!-- QR Code Container -->
+                        <div class="bg-white p-4 rounded-2xl shadow-inner mb-6 inline-block">
+                            <img id="ppab-qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&amp;data=https://bit.ly/4BFCY7N" alt="QR Code PPAB" class="w-44 h-44 object-contain">
+                        </div>
+
+                        <!-- Admin QR / Link Customizer Note -->
+                        <div id="admin-qr-btn-container" class="mb-4 w-full hidden space-y-2">
+                            <button onclick="changeQrLink()" class="w-full text-xs text-gmniGold hover:underline font-semibold bg-gray-800 px-3 py-2 rounded-lg border border-gray-700">
+                                <i class="fa-solid fa-link"></i> Ubah Tautan / URL Google Form PPAB
+                            </button>
+                            <button onclick="changeQrImageFile()" class="w-full text-xs text-gmniGold hover:underline font-semibold bg-gray-800 px-3 py-2 rounded-lg border border-gray-700">
+                                <i class="fa-solid fa-image"></i> Ganti Gambar QR (JPG/PNG)
+                            </button>
+                        </div>
+
+                        <div class="flex flex-wrap justify-center gap-4 w-full">
+                            <button onclick="copyToClipboard(currentGFormLink)" class="flex-1 min-w-[140px] py-3 px-4 bg-gray-800 hover:bg-gray-700 text-white font-semibold rounded-xl border border-gray-700 transition flex items-center justify-center space-x-2">
+                                <i class="fa-solid fa-copy text-gmniGold"></i>
+                                <span>Salin Tautan</span>
+                            </button>
+                            <a id="gform-btn-link" href="https://bit.ly/4BFCY7N" target="_blank" class="flex-1 min-w-[140px] py-3 px-4 bg-gmniRed hover:bg-red-700 text-white font-semibold rounded-xl shadow-lg transition flex items-center justify-center space-x-2" rel="noopener noreferrer">
+                                <i class="fa-solid fa-external-link-alt"></i>
+                                <span>Formulir PPAB</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Social Media & Location -->
+                    <div class="space-y-6 reveal-on-scroll">
+                        <!-- Social Handles -->
+                        <div class="bg-gray-950 p-8 rounded-3xl border border-gray-800 shadow-2xl">
+                            <h3 class="text-xl font-bold text-white mb-4 flex items-center space-x-3">
+                                <i class="fa-solid fa-share-nodes text-gmniGold"></i>
+                                <span>Media Sosial Resmi</span>
+                            </h3>
+                            <div class="space-y-3">
+                                <a href="https://instagram.com/gmni.wonosobo" target="_blank" class="flex items-center justify-between p-3.5 rounded-xl bg-gray-800/60 hover:bg-gray-800 border border-gray-700/60 text-gray-200 hover:text-white transition" rel="noopener noreferrer">
+                                    <div class="flex items-center space-x-3">
+                                        <i class="fa-brands fa-instagram text-gmniRed text-xl w-6"></i>
+                                        <span class="font-medium">DPC GMNI Wonosobo</span>
+                                    </div>
+                                    <span class="text-xs text-gmniGold font-semibold">@gmni.wonosobo</span>
+                                </a>
+                                <a href="https://instagram.com/gmni.feb.unsiq" target="_blank" class="flex items-center justify-between p-3.5 rounded-xl bg-gray-800/60 hover:bg-gray-800 border border-gray-700/60 text-gray-200 hover:text-white transition" rel="noopener noreferrer">
+                                    <div class="flex items-center space-x-3">
+                                        <i class="fa-brands fa-instagram text-gmniRed text-xl w-6"></i>
+                                        <span class="font-medium">DPK FEB UNSIQ</span>
+                                    </div>
+                                    <span class="text-xs text-gmniGold font-semibold">@gmni.feb.unsiq</span>
+                                </a>
+                                <a href="https://instagram.com/gmnifksp.unsiq" target="_blank" class="flex items-center justify-between p-3.5 rounded-xl bg-gray-800/60 hover:bg-gray-800 border border-gray-700/60 text-gray-200 hover:text-white transition" rel="noopener noreferrer">
+                                    <div class="flex items-center space-x-3">
+                                        <i class="fa-brands fa-instagram text-gmniRed text-xl w-6"></i>
+                                        <span class="font-medium">DPK FKSP UNSIQ</span>
+                                    </div>
+                                    <span class="text-xs text-gmniGold font-semibold">@gmnifksp.unsiq</span>
+                                </a>
+                                <a href="https://instagram.com/gmnifitkunsiq" target="_blank" class="flex items-center justify-between p-3.5 rounded-xl bg-gray-800/60 hover:bg-gray-800 border border-gray-700/60 text-gray-200 hover:text-white transition" rel="noopener noreferrer">
+                                    <div class="flex items-center space-x-3">
+                                        <i class="fa-brands fa-instagram text-gmniRed text-xl w-6"></i>
+                                        <span class="font-medium">DPK FITK UNSIQ</span>
+                                    </div>
+                                    <span class="text-xs text-gmniGold font-semibold">@gmnifitkunsiq</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Location with updated Google Maps address and link -->
+                        <div class="bg-gray-950 p-8 rounded-3xl border border-gray-800 shadow-2xl">
+                            <div class="flex items-center justify-between mb-3">
+                                <h3 class="text-xl font-bold text-white flex items-center space-x-3">
+                                    <i class="fa-solid fa-location-dot text-gmniGold"></i>
+                                    <span>Sekretariat Cabang</span>
+                                </h3>
+                                <!-- Ubah Maps button hidden from main public view, visible only in admin mode -->
+                                <button id="admin-maps-btn" onclick="changeMapsLink()" class="text-xs text-gmniGold hover:underline font-semibold bg-gray-800 px-2.5 py-1 rounded-lg border border-gray-700 hidden">
+                                    <i class="fa-solid fa-pen"></i> Ubah Maps
+                                </button>
+                            </div>
+                            <p class="text-gray-300 text-sm mb-4" data-editable="true" data-key="secretariat_address">
+                                Jl. KH. Abdurrahman Wahid, RT.4/RW.XII, Anget, Kalianget, Kec. Wonosobo, Kabupaten Wonosobo, Jawa Tengah 56319.
+                            </p>
+                            <a id="maps-link-anchor" href="https://maps.app.goo.gl/p3bCzxqUrKEd3tkf7" target="_blank" class="inline-flex items-center space-x-2 text-sm text-gmniGold font-semibold hover:underline" rel="noopener noreferrer">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <span>Buka di Google Maps</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-950 border-t border-gray-800 py-8 text-center text-sm text-gray-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-2 reveal-on-scroll">
+            <p class="font-bold text-gmniGold tracking-wide text-base">Berdaulat, Berdikari, Berkepribadian</p>
+            <p class="font-bold text-gray-200 tracking-wide">Pejuang Pemikir, Pemikir Pejuang</p>
+            <p class="font-medium text-gmniRed tracking-wide">DPC GMNI Wonosobo</p>
+            <p class="pt-2 border-t border-gray-900">© 2026 DPC GMNI Wonosobo. All rights reserved. • Made with revolutionary spirit ♥ derimakasii ✌️</p>
+        </div>
+    </footer>
+
+    <!-- FLOATING BACK TO TOP BUTTON -->
+    <button onclick="scrollToTop()" id="back-to-top-btn" title="Kembali ke atas" class="fixed bottom-6 left-6 z-40 bg-gmniGold hover:bg-amber-600 text-gray-950 p-3.5 rounded-full shadow-2xl transition transform hover:scale-110 flex items-center justify-center w-12 h-12 border-2 border-white/20">
+        <i class="fa-solid fa-arrow-up text-lg font-bold"></i>
+    </button>
+
+    <!-- ADMIN LOGIN MODAL -->
+    <div id="admin-modal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-4 transition-opacity duration-300 opacity-0 pointer-events-none">
+        <div class="bg-gray-900 border border-gray-800 rounded-3xl max-w-md w-full p-8 shadow-2xl relative transform transition-transform duration-300 scale-95" id="admin-modal-box">
+            <button onclick="closeAdminModal()" class="absolute top-6 right-6 text-gray-400 hover:text-white">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <div class="text-center mb-6">
+                <div class="w-14 h-14 bg-gmniRed/20 border border-gmniRed/40 text-gmniRed rounded-2xl flex items-center justify-center mx-auto mb-3 text-2xl">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Login</h3>
+                <p class="text-gray-400 text-xs mt-1">masukan username dan password</p>
+            </div>
+            <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold uppercase text-gray-400 mb-1">Username</label>
+                    <input type="text" id="admin-user" required="" class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-gmniGold" placeholder="hi stalker!">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase text-gray-400 mb-1">Password</label>
+                    <div class="relative">
+                        <input type="password" id="admin-pass" required="" class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 pr-12 text-white focus:outline-none focus:border-gmniGold" placeholder="who are you?">
+                        <button type="button" onclick="togglePasswordVisibility()" class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white p-1">
+                            <i id="eye-icon" class="fa-solid fa-eye-slash"></i>
+                        </button>
+                    </div>
+                </div>
+                <button type="submit" class="w-full py-3.5 bg-gmniRed hover:bg-red-700 text-white font-bold rounded-xl shadow-lg transition">
+                    masuk
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ADMIN CREDENTIALS SETTINGS MODAL -->
+    <div id="settings-modal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="bg-gray-900 border border-gmniGold rounded-3xl max-w-md w-full p-8 shadow-2xl relative transform scale-95 transition-transform duration-300">
+            <button onclick="closeSettingsModal()" class="absolute top-6 right-6 text-gray-400 hover:text-white">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <div class="text-center mb-6">
+                <div class="w-14 h-14 bg-gmniGold/20 border border-gmniGold/40 text-gmniGold rounded-2xl flex items-center justify-center mx-auto mb-3 text-2xl">
+                    <i class="fa-solid fa-key"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Ubah Kredensial Admin</h3>
+                <p class="text-gray-400 text-xs mt-1">Perbarui username dan password login admin Anda.</p>
+            </div>
+            <form onsubmit="handleUpdateCredentials(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold uppercase text-gray-400 mb-1">Username Baru</label>
+                    <input type="text" id="new-admin-user" required="" class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-gmniGold" placeholder="username baru">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase text-gray-400 mb-1">Password Baru</label>
+                    <input type="text" id="new-admin-pass" required="" class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-gmniGold" placeholder="password baru">
+                </div>
+                <button type="submit" class="w-full py-3.5 bg-gmniGold hover:bg-amber-600 text-gray-950 font-bold rounded-xl shadow-lg transition">
+                    Simpan Kredensial Baru
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ADMIN FLOATING TOOLBAR -->
+    <div id="admin-toolbar" class="fixed bottom-6 right-6 z-50 bg-gray-900 border-2 border-gmniGold text-white px-6 py-3 rounded-2xl shadow-2xl items-center space-x-4 hidden">
+        <div class="flex items-center space-x-2">
+            <span class="w-3 h-3 rounded-full bg-green-500 animate-pulse"></span>
+            <span class="font-bold text-sm">Mode Admin Aktif</span>
+        </div>
+        <div class="flex space-x-2">
+            <button onclick="openSettingsModal()" class="px-3 py-1.5 bg-amber-600 hover:bg-amber-500 text-white font-bold rounded-lg text-xs transition" title="Ubah Username/Password">
+                <i class="fa-solid fa-key"></i> Akun
+            </button>
+            <button onclick="saveAdminChanges()" class="px-3 py-1.5 bg-gmniGold hover:bg-amber-600 text-gray-950 font-bold rounded-lg text-xs transition">
+                Simpan
+            </button>
+            <button onclick="logoutAdmin()" class="px-3 py-1.5 bg-gray-800 hover:bg-gray-700 text-gray-300 font-bold rounded-lg text-xs transition">
+                Keluar
+            </button>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-6 left-1/2 transform -translate-x-1/2 z-50 bg-gray-900 border border-gmniGold text-white px-6 py-3 rounded-2xl shadow-2xl transition-all duration-300 text-sm font-medium flex items-center space-x-2 opacity-0 pointer-events-none">
+        <i class="fa-solid fa-circle-check text-gmniGold"></i>
+        <span id="toast-msg">Login Admin Berhasil! Mode Editor Diaktifkan.</span>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC & STATE -->
+    <script>
+        // --- DATA & STATE ---
+        let currentGFormLink = "https://bit.ly/4BFCY7N";
+        let currentMapsLink = "https://maps.app.goo.gl/p3bCzxqUrKEd3tkf7";
+        let currentQrImageSrc = "";
+        let adminCreds = { user: "admin", pass: "gmniwonosobo" };
+
+        let structIcons = {
+            ketua: { type: 'icon', val: 'fa-solid fa-user-tie' },
+            sekretaris: { type: 'icon', val: 'fa-solid fa-file-pen' },
+            bendahara: { type: 'icon', val: 'fa-solid fa-wallet' },
+            org: { type: 'icon', val: 'fa-solid fa-sitemap' },
+            pol: { type: 'icon', val: 'fa-solid fa-landmark' },
+            kad: { type: 'icon', val: 'fa-solid fa-graduation-cap' },
+            sar: { type: 'icon', val: 'fa-solid fa-star' }
+        };
+
+        const defaultData = {
+            hero_title_1: "DPC GMNI",
+            hero_title_2: "Wonosobo",
+            hero_subtitle: "Wadah perjuangan kader intelektual revolusioner berlandaskan Marhaenisme di dataran tinggi Wonosobo.",
+            about_heading: "Tentang Kami & Ideologi",
+            about_salute: "Merdeka!",
+            about_desc_1: "DPC GMNI Wonosobo adalah organisasi kader dan organisasi perjuangan yang berlandaskan Marhaenisme ajaran Bung Karno. Menjadi ruang persemaian kader, pengembangan intelektual, serta pengabdian sosial di Kabupaten Wonosobo demi mewujudkan masyarakat adil makmur.",
+            about_desc_2: "Berkomitmen teguh pada independensi organisasi, mengemban motto suci: \"Pejuang Pemikir, Pemikir Pejuang\".",
+            about_independence_title: "Independensi Organisasi",
+            about_independence_desc: "GMNI senantiasa berdiri di atas kepribadian sendiri, berpihak kepada kaum Marhaen tanpa menjadi alat kepentingan praktis golongan tertentu.",
+            foundations_title: "Pilar Analisis Gerakan (Marhaenisme)",
+            foundations_subtitle: "Marhaenisme digunakan sebagai pisau analisis sosial dengan bersandar pada 3 pilar utama:",
+            pillar_1_title: "Pancasila 1 Juni 1945",
+            pillar_1_desc: "Pancasila sebagai philosophische grondslag bangsa Indonesia.",
+            pillar_2_title: "UUD 1945",
+            pillar_2_desc: "Arah perjuangan nasional dalam mewujudkan kesejahteraan dan keadilan sosial.",
+            pillar_3_title: "Pancalogi GMNI",
+            pillar_3_desc: "Pedoman sikap, watak, dan langkah juang kader GMNI dalam kehidupan berbangsa.",
+            pancalogi_intro: "Adapun pancalogi GMNI sebagai berikut:",
+            history_heading: "Sejarah & Profil Perjuangan",
+            history_national_title: "Sejarah Singkat GMNI Nasional",
+            history_national_desc1: "GMNI didirikan secara resmi pada Kongres I di Surabaya tanggal 23 Maret 1954. Kelahiran GMNI merupakan hasil fusi atau peleburan dari tiga organisasi mahasiswa nasionalis sebelumnya: Gerakan Mahasiswa Marhaenis (GMM) di Yogyakarta, Gerakan Mahasiswa Merdeka (GMM) di Surabaya, dan Gerakan Mahasiswa Demokrat Indonesia (GMDI) di Jakarta.",
+            history_national_desc2: "Peleburan ini disatukan oleh kesamaan azas, ideologi, dan tujuan untuk menyatukan seluruh elemen mahasiswa nasionalis revolusioner dalam wadah tunggal demi mengisi kemerdekaan Republik Indonesia.",
+            history_local_title: "Sejarah DPC GMNI Wonosobo",
+            history_local_desc1: "Perjuangan GMNI di Kabupaten Wonosobo berakar dari kelompok-kelompok studi mahasiswa (khususnya basis UNSIQ dan kampus strategis lainnya). Berangkat dari kepedulian terhadap isu-isu kerakyatan, agraria, kawasan pegunungan, dan keadilan sosial di Wonosobo.",
+            history_local_desc2: "Melalui fase panjang konsolidasi kader, status Caretaker, hingga akhirnya dikukuhkan menjadi Dewan Pimpinan Cabang (DPC) Definitif yang aktif mengawal dinamika kepemudaan dan kebijakan publik di Wonosobo.",
+            vm_heading: "Visi & Misi DPC GMNI Wonosobo",
+            vision_card_title: "Visi Organisasi",
+            vision_text: "\"Mewujudkan DPC GMNI Wonosobo sebagai Organisasi Pergerakan yang Adaptif, Solutif, dan Kolaboratif Berbasis Penguatan Ideologi serta Pengembangan Karakter Kader.\"",
+            mission_card_title: "Misi Organisasi",
+            prog_heading: "Program Kerja DPC GMNI Wonosobo",
+            struct_heading: "Struktur Organisasi",
+            contact_heading: "Pendaftaran PPAB & Kontak Resmi",
+            ppab_title: "Pekan Penerimaan Anggota Baru (PPAB)",
+            ppab_desc: "Scan QR Code di bawah atau klik tombol tautan untuk mendaftarkan diri menjadi kader Marhaenis GMNI Wonosobo.",
+            secretariat_address: "Jl. KH. Abdurrahman Wahid, RT.4/RW.XII, Anget, Kalianget, Kec. Wonosobo, Kabupaten Wonosobo, Jawa Tengah 56319.",
+            desc_ketua: "Penanggung jawab utama organisasi yang memimpin kerja kolektif dan mewakili DPC dalam berbagai kegiatan internal maupun eksternal organisasi.",
+            desc_sekretaris: "Mengelola administrasi, kearsipan, persuratan, serta inventaris organisasi.",
+            desc_bendahara: "Mengelola iuran, menyusun anggaran, serta melakukan pelaporan keuangan cabang.",
+            desc_org: "Mengelola penataan kelembagaan, melakukan supervisi terhadap DPK, serta menjaga disiplin organisasi.",
+            desc_pol: "Mengembangkan publikasi media, penulisan wacana, serta penyebaran gagasan dan ideologi organisasi.",
+            desc_kad: "Mengelola pelaksanaan PPAB, KTD, serta pengawasan terhadap kualitas kurikulum kaderisasi.",
+            desc_sar: "Mengembangkan wacana gender dan keperempuanan serta mengorganisasi kader Sarinah."
+        };
+
+        let pancalogiItems = [
+            { title: "Ideologi", desc: "Teguh mengamalkan Marhaenisme ajaran Bung Karno dan Pancasila 1 Juni 1945." },
+            { title: "Revolusi", desc: "Senantiasa berjiwa revolusioner pembawa perubahan sosial yang progresif." },
+            { title: "Organisasi", desc: "Solid, disiplin, demokratis, dan menjunjung tinggi aturan organisasi." },
+            { title: "Studi", desc: "Menjadikan tradisi baca, diskusi, dan dialektika sebagai nafas intelektual kader." },
+            { title: "Integrasi", desc: "Menyatu dengan rakyat, peka terhadap persoalan kaum marhaen di akar rumput." }
+        ];
+
+        let misiItems = [
+            "1. Penguatan kaderisasi berjenjang dan terstruktur berbasis ideologisasi Marhaenisme yang progresif.",
+            "2. Membangun pengorganisasian komisariat yang adaptif terhadap perkembangan zaman dan dinamika kampus.",
+            "3. Menjalin kolaborasi strategis dengan elemen kepemudaan, masyarakat, dan pengawalan kebijakan publik."
+        ];
+
+        let programData = {
+            "Harian": [
+                { title: "Pemeliharaan Ruang Komunikasi Internal", desc: "Menjaga keaktifan komunikasi antar pengurus." }
+            ],
+            "Mingguan": [
+                { title: "Monitoring & Pendampingan DPK", desc: "Pemantauan berkala kegiatan komisariat." },
+                { title: "Optimalisasi Aspirasi", desc: "Menampung dan merespons isu mahasiswa." },
+                { title: "Sinergi Lintas Komisariat", desc: "Membangun soliditas antar komisariat." }
+            ],
+            "Bulanan": [
+                { title: "Rapat Evaluasi Internal DPC", desc: "Evaluasi program kerja bulanan." },
+                { title: "Pemetaan Keaktifan Kader", desc: "Database dan progres kaderisasi." },
+                { title: "Restorasi & Pendampingan", desc: "Kunjungan langsung ke komisariat." },
+                { title: "Konsolidasi Selapanan", desc: "Pertemuan rutin bulanan." },
+                { title: "Kelas Ideologi", desc: "Diskusi mendalam ajaran Bung Karno." },
+                { title: "Laporan Kas Organisasi", desc: "Transparansi keuangan cabang." }
+            ],
+            "Tahunan": [
+                { title: "Pekan Penerimaan Anggota Baru (PPAB)", desc: "Menjaring kader baru (minimal 2x setahun)." },
+                { title: "Kaderisasi Tingkat Dasar (KTD)", desc: "Pendidikan formal pembentukan pejuang pemikir." },
+                { title: "GMNI Menginspirasi", desc: "Bakti sosial di pelosok Wonosobo." },
+                { title: "Target Karya Tulis Kader", desc: "Mendorong budaya menulis kritis." }
+            ],
+            "Insidentil": [
+                { title: "Sinergitas Antar-Lembaga", desc: "Kerjasama dengan OKP dan pemerintah." },
+                { title: "Forum Diskusi Lintas Cabang", desc: "Kajian regional Jawa Tengah." },
+                { title: "Advokasi Sosial & Kebijakan Publik", desc: "Respons cepat isu kerakyatan." },
+                { title: "Publikasi Media", desc: "Pengelolaan narasi pergerakan digital." }
+            ]
+        };
+
+        let carouselPhotos = [
+            "https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1000&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1000&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1515187029135-18ee286d815b?q=80&w=1000&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1000&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=1000&auto=format&fit=crop"
+        ];
+
+        let isAdminLoggedIn = false;
+        let activeTab = "Harian";
+
+        // --- INIT & LOCALSTORAGE ---
+        window.addEventListener('DOMContentLoaded', () => {
+            loadSavedData();
+            renderPancalogi();
+            renderMisi();
+            renderProgramTabs();
+            renderProgramContent(activeTab);
+            renderCarousel();
+            renderStructIcons();
+            initScrollReveal();
+        });
+
+        // --- SCROLL REVEAL (BOTTOM TO TOP) & PROGRESS BAR ---
+        function initScrollReveal() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -30px 0px"
+            };
+
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.reveal-on-scroll').forEach(el => {
+                revealObserver.observe(el);
+            });
+        }
+
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            const progressEl = document.getElementById('scroll-progress');
+            if (progressEl) progressEl.style.width = scrollPercent + '%';
+        });
+
+        // --- INTERACTIVE QUOTES, FAQ & ASPIRATIONS ---
+        const marhaenQuotes = [
+            { text: "\"Berikan aku 1.000 orang tua, niscaya akan kucabut Semeru dari akarnya. Berikan aku 10 pemuda, niscaya akan kuguncangkan dunia.\"", author: "— Bung Karno" },
+            { text: "\"Ilmu pengetahuan tanpa amal adalah kosong, amal tanpa ilmu pengetahuan adalah buta. Jadilah Pejuang Pemikir, Pemikir Pejuang.\"", author: "— Doktrin Perjuangan GMNI" },
+            { text: "\"Perjuanganku lebih mudah karena mengusir penjajah, perjuanganmu akan lebih sulit karena melawan bangsamu sendiri.\"", author: "— Bung Karno" },
+            { text: "\"Kaum Marhaen adalah mereka yang dimiskinkan oleh sistem yang tidak adil. Tugas kita membebaskannya!\"", author: "— Marhaenisme" }
+        ];
+        let quoteIndex = 0;
+
+        function nextQuote() {
+            quoteIndex = (quoteIndex + 1) % marhaenQuotes.length;
+            const textEl = document.getElementById('marhaen-quote-text');
+            const authorEl = document.getElementById('marhaen-quote-author');
+            textEl.style.opacity = '0';
+            setTimeout(() => {
+                textEl.innerText = marhaenQuotes[quoteIndex].text;
+                authorEl.innerText = marhaenQuotes[quoteIndex].author;
+                textEl.style.opacity = '1';
+            }, 250);
+        }
+
+        function toggleFaq(num) {
+            const body = document.getElementById(`faq-body-${num}`);
+            const icon = document.getElementById(`faq-icon-${num}`);
+            const isHidden = body.classList.contains('hidden');
+            if (isHidden) {
+                body.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                body.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        function submitAspiration(e) {
+            e.preventDefault();
+            const name = document.getElementById('asp-name').value || "Kader Anonim";
+            const topic = document.getElementById('asp-topic').value;
+            const msg = document.getElementById('asp-message').value;
+            const savedAsp = JSON.parse(localStorage.getItem('gmni_aspirations') || '[]');
+            savedAsp.push({ name, topic, msg, date: new Date().toLocaleDateString('id-ID') });
+            localStorage.setItem('gmni_aspirations', JSON.stringify(savedAsp));
+            document.getElementById('asp-name').value = '';
+            document.getElementById('asp-message').value = '';
+            showToast("Terima kasih! Aspirasi Anda telah tercatat untuk DPC GMNI Wonosobo.");
+        }
+
+        function loadSavedData() {
+            const savedText = localStorage.getItem('gmni_wonosobo_text');
+            if (savedText) {
+                try {
+                    const parsed = JSON.parse(savedText);
+                    Object.keys(parsed).forEach(key => {
+                        const el = document.querySelector(`[data-key="${key}"]`);
+                        if (el) el.innerText = parsed[key];
+                    });
+                } catch(e) {}
+            }
+
+            const savedPhotos = localStorage.getItem('gmni_wonosobo_photos');
+            if (savedPhotos) {
+                try { carouselPhotos = JSON.parse(savedPhotos); } catch(e) {}
+            }
+
+            const savedGForm = localStorage.getItem('gmni_gform_link');
+            if (savedGForm) {
+                currentGFormLink = savedGForm;
+                document.getElementById('gform-btn-link').href = currentGFormLink;
+                updateQrImageDisplay();
+            }
+
+            const savedQrImg = localStorage.getItem('gmni_qr_image_src');
+            if (savedQrImg) {
+                currentQrImageSrc = savedQrImg;
+                updateQrImageDisplay();
+            }
+
+            const savedMaps = localStorage.getItem('gmni_maps_link');
+            if (savedMaps) {
+                currentMapsLink = savedMaps;
+                document.getElementById('maps-link-anchor').href = currentMapsLink;
+            }
+
+            const savedPrograms = localStorage.getItem('gmni_programs');
+            if (savedPrograms) {
+                try { programData = JSON.parse(savedPrograms); } catch(e) {}
+            }
+
+            const savedIcons = localStorage.getItem('gmni_struct_icons');
+            if (savedIcons) {
+                try { structIcons = JSON.parse(savedIcons); } catch(e) {}
+            }
+
+            const savedPancalogi = localStorage.getItem('gmni_pancalogi_items');
+            if (savedPancalogi) {
+                try { pancalogiItems = JSON.parse(savedPancalogi); } catch(e) {}
+            }
+
+            const savedMisi = localStorage.getItem('gmni_misi_items');
+            if (savedMisi) {
+                try { misiItems = JSON.parse(savedMisi); } catch(e) {}
+            }
+
+            const savedCreds = localStorage.getItem('gmni_admin_creds');
+            if (savedCreds) {
+                try { adminCreds = JSON.parse(savedCreds); } catch(e) {}
+            }
+        }
+
+        // --- RENDERING ---
+        function renderPancalogi() {
+            const grid = document.getElementById('pancalogi-grid');
+            grid.innerHTML = pancalogiItems.map((item, idx) => `
+                <div class="bg-gray-800/80 p-6 rounded-2xl border border-gray-700 shadow-lg text-center hover:border-gmniGold transition relative group">
+                    <div class="w-10 h-10 rounded-full bg-gmniRed text-white font-bold mx-auto flex items-center justify-center mb-4 text-sm">${idx + 1}</div>
+                    <h4 class="text-lg font-bold text-white mb-2" ${isAdminLoggedIn ? `contenteditable="true" onblur="updatePancalogiTitle(${idx}, this.innerText)" class="border-b border-dashed border-gmniGold px-1"` : ''}>${item.title}</h4>
+                    <p class="text-gray-300 text-xs sm:text-sm" ${isAdminLoggedIn ? `contenteditable="true" onblur="updatePancalogiDesc(${idx}, this.innerText)" class="border-b border-dashed border-gmniGold px-1"` : ''}>${item.desc}</p>
+                </div>
+            `).join('');
+        }
+
+        function updatePancalogiTitle(idx, val) { pancalogiItems[idx].title = val; }
+        function updatePancalogiDesc(idx, val) { pancalogiItems[idx].desc = val; }
+
+        function renderMisi() {
+            const container = document.getElementById('misi-container');
+            container.innerHTML = misiItems.map((misi, idx) => `
+                <div class="p-4 rounded-xl bg-gray-900/60 border border-gray-800 text-gray-200 text-sm sm:text-base font-medium flex items-center justify-between">
+                    <div class="flex items-center space-x-3 flex-1">
+                        <i class="fa-solid fa-check text-gmniGold"></i>
+                        <span ${isAdminLoggedIn ? `contenteditable="true" onblur="updateMisiItem(${idx}, this.innerText)" class="border-b border-dashed border-gmniGold px-1 w-full"` : ''}>${misi}</span>
+                    </div>
+                    ${isAdminLoggedIn ? `<button onclick="deleteMisiItem(${idx})" class="text-red-400 hover:text-red-300 text-xs ml-2"><i class="fa-solid fa-trash"></i></button>` : ''}
+                </div>
+            `).join('') + (isAdminLoggedIn ? `<button onclick="addMisiItem()" class="mt-3 px-3 py-1.5 bg-gmniGold text-gray-950 font-bold rounded-lg text-xs hover:bg-amber-500"><i class="fa-solid fa-plus"></i> Tambah Misi</button>` : '');
+        }
+
+        function updateMisiItem(idx, val) { misiItems[idx] = val; }
+        function addMisiItem() {
+            const val = prompt("Masukkan kalimat misi baru:");
+            if(val) { misiItems.push(val); renderMisi(); showToast("Misi ditambahkan!"); }
+        }
+        function deleteMisiItem(idx) {
+            if(confirm("Hapus misi ini?")) { misiItems.splice(idx, 1); renderMisi(); showToast("Misi dihapus."); }
+        }
+
+        function renderProgramTabs() {
+            const tabsContainer = document.getElementById('program-tabs');
+            const keys = Object.keys(programData);
+            tabsContainer.innerHTML = keys.map(key => `
+                <button onclick="switchProgramTab('${key}')" class="px-5 py-2.5 rounded-xl font-semibold text-sm transition ${activeTab === key ? 'bg-gmniRed text-white shadow-lg' : 'bg-gray-800 text-gray-300 hover:bg-gray-700 hover:text-white'}">
+                    ${key}
+                </button>
+            `).join('');
+        }
+
+        function switchProgramTab(key) {
+            activeTab = key;
+            renderProgramTabs();
+            renderProgramContent(key);
+        }
+
+        function renderProgramContent(key) {
+            const contentDiv = document.getElementById('program-content');
+            const items = programData[key];
+            contentDiv.innerHTML = `
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="text-2xl font-bold text-gmniGold flex items-center space-x-3">
+                        <i class="fa-solid fa-calendar-star text-gmniRed"></i>
+                        <span>Periode: ${key}</span>
+                    </h3>
+                    ${isAdminLoggedIn ? `<button onclick="addProgramItem('${key}')" class="px-3 py-1.5 bg-gmniGold text-gray-950 font-bold rounded-lg text-xs hover:bg-amber-500"><i class="fa-solid fa-plus"></i> Tambah Program</button>` : ''}
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    ${items.map((item, idx) => `
+                        <div class="p-5 rounded-2xl bg-gray-800/80 border border-gray-700/80 shadow-md relative group">
+                            <h4 class="font-bold text-white text-base mb-2 flex items-start justify-between">
+                                <span class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-circle-chevron-right text-gmniGold text-xs"></i>
+                                    <span ${isAdminLoggedIn ? `contenteditable="true" onblur="updateProgTitle('${key}', ${idx}, this.innerText)" class="border-b border-dashed border-gmniGold px-1"` : ''}>${item.title}</span>
+                                </span>
+                                ${isAdminLoggedIn ? `<button onclick="deleteProgramItem('${key}', ${idx})" class="text-red-400 hover:text-red-300 text-xs"><i class="fa-solid fa-trash"></i></button>` : ''}
+                            </h4>
+                            <p class="text-gray-300 text-sm pl-5" ${isAdminLoggedIn ? `contenteditable="true" onblur="updateProgDesc('${key}', ${idx}, this.innerText)" class="border-b border-dashed border-gmniGold px-1"` : ''}>${item.desc}</p>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+        }
+
+        function updateProgTitle(key, idx, val) { programData[key][idx].title = val; }
+        function updateProgDesc(key, idx, val) { programData[key][idx].desc = val; }
+        function addProgramItem(key) {
+            const title = prompt("Nama Program Kerja baru:");
+            const desc = prompt("Deskripsi Program Kerja:");
+            if(title) {
+                programData[key].push({ title, desc: desc || "" });
+                renderProgramContent(key);
+                showToast("Program baru ditambahkan!");
+            }
+        }
+        function deleteProgramItem(key, idx) {
+            if(confirm("Hapus program ini?")) {
+                programData[key].splice(idx, 1);
+                renderProgramContent(key);
+                showToast("Program dihapus.");
+            }
+        }
+
+        function renderCarousel() {
+            const carousel = document.getElementById('hero-carousel');
+            carousel.innerHTML = carouselPhotos.map((url, idx) => `
+                <div class="flex-shrink-0 w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border-2 border-gray-700 shadow-2xl relative snap-center group cursor-pointer" onclick="updateHeroBg('${url}')">
+                    <img src="${url}" alt="Aktivitas GMNI" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-40 group-hover:opacity-20 transition"></div>
+                    <div class="absolute bottom-3 right-3 flex items-center space-x-2">
+                        ${isAdminLoggedIn ? `<button onclick="event.stopPropagation(); editCarouselPhoto(${idx})" class="bg-gmniGold text-gray-950 px-3 py-1 rounded-lg text-xs font-bold hover:bg-amber-500"><i class="fa-solid fa-pen"></i> Ganti Foto</button>` : `<span class="text-xs text-gmniGold bg-black/60 px-2.5 py-1 rounded-lg backdrop-blur-sm"><i class="fa-solid fa-eye"></i> Klik untuk Background</span>`}
+                    </div>
+                </div>
+            `).join('');
+            if(carouselPhotos.length > 0) {
+                document.getElementById('hero-bg').style.backgroundImage = `url('${carouselPhotos[0]}')`;
+            }
+        }
+
+        function updateHeroBg(url) {
+            document.getElementById('hero-bg').style.backgroundImage = `url('${url}')`;
+            showToast("Background hero diperbarui!");
+        }
+
+        function scrollCarousel(direction) {
+            const carousel = document.getElementById('hero-carousel');
+            carousel.scrollBy({ left: direction * 320, behavior: 'smooth' });
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderStructIcons() {
+            Object.keys(structIcons).forEach(key => {
+                const container = document.getElementById(`struct-icon-container-${key}`);
+                if(container) {
+                    const item = structIcons[key];
+                    if(item.type === 'image') {
+                        container.innerHTML = `<img src="${item.val}" alt="Icon" class="w-full h-full object-cover">`;
+                    } else {
+                        container.innerHTML = `<i id="struct-icon-${key}" class="${item.val}"></i>`;
+                    }
+                }
+
+                const btnContainer = document.getElementById(`struct-edit-btn-${key}`);
+                if(btnContainer) {
+                    if(isAdminLoggedIn) {
+                        btnContainer.classList.remove('hidden');
+                    } else {
+                        btnContainer.classList.add('hidden');
+                    }
+                }
+            });
+        }
+
+        function editStructIcon(key) {
+            const choice = prompt("Pilih tipe aset:\n1. Ketik 'icon' untuk FontAwesome class (contoh: fa-solid fa-user-tie)\n2. Ketik 'image' untuk URL Gambar (JPG/PNG)", structIcons[key].type);
+            if(choice === 'icon') {
+                const newIcon = prompt("Masukkan kelas FontAwesome icon:", structIcons[key].val);
+                if(newIcon) {
+                    structIcons[key] = { type: 'icon', val: newIcon.trim() };
+                    localStorage.setItem('gmni_struct_icons', JSON.stringify(structIcons));
+                    renderStructIcons();
+                    showToast("Icon struktur organisasi diperbarui!");
+                }
+            } else if(choice === 'image') {
+                const newImg = prompt("Masukkan URL gambar (JPG/PNG):", structIcons[key].type === 'image' ? structIcons[key].val : '');
+                if(newImg) {
+                    structIcons[key] = { type: 'image', val: newImg.trim() };
+                    localStorage.setItem('gmni_struct_icons', JSON.stringify(structIcons));
+                    renderStructIcons();
+                    showToast("Gambar struktur organisasi diperbarui!");
+                }
+            }
+        }
+
+        // --- DYNAMIC LINKS & QR ---
+        function updateQrImageDisplay() {
+            const qrImg = document.getElementById('ppab-qr-img');
+            if (currentQrImageSrc && currentQrImageSrc.trim() !== "") {
+                qrImg.src = currentQrImageSrc;
+            } else {
+                qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(currentGFormLink)}`;
+            }
+        }
+
+        function changeQrLink() {
+            const newLink = prompt("Masukkan URL Google Form / Link Pendaftaran PPAB baru:", currentGFormLink);
+            if(newLink && newLink.trim() !== "") {
+                currentGFormLink = newLink.trim();
+                document.getElementById('gform-btn-link').href = currentGFormLink;
+                updateQrImageDisplay();
+                localStorage.setItem('gmni_gform_link', currentGFormLink);
+                showToast("Tautan GForm PPAB berhasil diperbarui!");
+            }
+        }
+
+        function changeQrImageFile() {
+            const newImgUrl = prompt("Masukkan URL gambar QR baru (format JPG/PNG):", currentQrImageSrc);
+            if(newImgUrl !== null) {
+                currentQrImageSrc = newImgUrl.trim();
+                updateQrImageDisplay();
+                localStorage.setItem('gmni_qr_image_src', currentQrImageSrc);
+                showToast("Gambar QR Code berhasil diperbarui!");
+            }
+        }
+
+        function changeMapsLink() {
+            const newMaps = prompt("Masukkan URL Google Maps Sekretariat baru:", currentMapsLink);
+            if(newMaps && newMaps.trim() !== "") {
+                currentMapsLink = newMaps.trim();
+                document.getElementById('maps-link-anchor').href = currentMapsLink;
+                localStorage.setItem('gmni_maps_link', currentMapsLink);
+                showToast("Tautan Google Maps berhasil diperbarui!");
+            }
+        }
+
+        // --- DRAWER ---
+        function toggleDrawer() {
+            const backdrop = document.getElementById('drawer-backdrop');
+            const panel = document.getElementById('drawer-panel');
+            const isOpen = panel.classList.contains('translate-x-full');
+            if (isOpen) {
+                backdrop.classList.remove('opacity-0', 'pointer-events-none');
+                panel.classList.remove('translate-x-full');
+            } else {
+                backdrop.classList.add('opacity-0', 'pointer-events-none');
+                panel.classList.add('translate-x-full');
+            }
+        }
+
+        // --- ADMIN LOGIN & CREDENTIALS ---
+        function openAdminModal() {
+            if (isAdminLoggedIn) {
+                showToast("Anda sudah berada dalam mode admin editor!");
+                return;
+            }
+            const modal = document.getElementById('admin-modal');
+            const box = document.getElementById('admin-modal-box');
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            box.classList.remove('scale-95');
+        }
+
+        function closeAdminModal() {
+            const modal = document.getElementById('admin-modal');
+            const box = document.getElementById('admin-modal-box');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            box.classList.add('scale-95');
+        }
+
+        function togglePasswordVisibility() {
+            const passInput = document.getElementById('admin-pass');
+            const eyeIcon = document.getElementById('eye-icon');
+            if (passInput.type === 'password') {
+                passInput.type = 'text';
+                eyeIcon.classList.remove('fa-eye');
+                eyeIcon.classList.add('fa-eye-slash');
+            } else {
+                passInput.type = 'password';
+                eyeIcon.classList.remove('fa-eye-slash');
+                eyeIcon.classList.add('fa-eye');
+            }
+        }
+
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const u = document.getElementById('admin-user').value;
+            const p = document.getElementById('admin-pass').value;
+            if (u === adminCreds.user && p === adminCreds.pass) {
+                isAdminLoggedIn = true;
+                closeAdminModal();
+                enableEditorMode();
+                showToast("Login Berhasil! Mode Editor Diaktifkan.");
+            } else {
+                showToast("Username atau Password salah!");
+            }
+        }
+
+        function openSettingsModal() {
+            const modal = document.getElementById('settings-modal');
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            document.getElementById('new-admin-user').value = adminCreds.user;
+            document.getElementById('new-admin-pass').value = adminCreds.pass;
+        }
+
+        function closeSettingsModal() {
+            const modal = document.getElementById('settings-modal');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+        }
+
+        function handleUpdateCredentials(e) {
+            e.preventDefault();
+            const u = document.getElementById('new-admin-user').value.trim();
+            const p = document.getElementById('new-admin-pass').value.trim();
+            if(u && p) {
+                adminCreds = { user: u, pass: p };
+                localStorage.setItem('gmni_admin_creds', JSON.stringify(adminCreds));
+                closeSettingsModal();
+                showToast("Username dan Password admin berhasil diperbarui!");
+            }
+        }
+
+        function enableEditorMode() {
+            document.getElementById('admin-toolbar').classList.remove('hidden');
+            document.getElementById('admin-toolbar').classList.add('flex');
+            document.getElementById('admin-qr-btn-container').classList.remove('hidden');
+            document.getElementById('admin-maps-btn').classList.remove('hidden');
+            
+            document.querySelectorAll('[data-editable="true"]').forEach(el => {
+                el.contentEditable = "true";
+                el.classList.add('border-b', 'border-dashed', 'border-gmniGold', 'bg-gmniGold/10', 'px-1', 'rounded');
+            });
+            renderCarousel();
+            renderPancalogi();
+            renderMisi();
+            renderProgramTabs();
+            renderProgramContent(activeTab);
+            renderStructIcons();
+        }
+
+        function logoutAdmin() {
+            isAdminLoggedIn = false;
+            document.getElementById('admin-toolbar').classList.remove('flex');
+            document.getElementById('admin-toolbar').classList.add('hidden');
+            document.getElementById('admin-qr-btn-container').classList.add('hidden');
+            document.getElementById('admin-maps-btn').classList.add('hidden');
+            
+            document.querySelectorAll('[data-editable="true"]').forEach(el => {
+                el.contentEditable = "false";
+                el.classList.remove('border-b', 'border-dashed', 'border-gmniGold', 'bg-gmniGold/10', 'px-1', 'rounded');
+            });
+            renderCarousel();
+            renderPancalogi();
+            renderMisi();
+            renderProgramTabs();
+            renderProgramContent(activeTab);
+            renderStructIcons();
+            showToast("Berhasil keluar dari mode admin.");
+        }
+
+        function saveAdminChanges() {
+            const textData = {};
+            document.querySelectorAll('[data-editable="true"]').forEach(el => {
+                const key = el.getAttribute('data-key');
+                if (key) textData[key] = el.innerText;
+            });
+            localStorage.setItem('gmni_wonosobo_text', JSON.stringify(textData));
+            localStorage.setItem('gmni_wonosobo_photos', JSON.stringify(carouselPhotos));
+            localStorage.setItem('gmni_programs', JSON.stringify(programData));
+            localStorage.setItem('gmni_struct_icons', JSON.stringify(structIcons));
+            localStorage.setItem('gmni_pancalogi_items', JSON.stringify(pancalogiItems));
+            localStorage.setItem('gmni_misi_items', JSON.stringify(misiItems));
+            showToast("Perubahan berhasil disimpan ke localStorage!");
+        }
+
+        function editCarouselPhoto(idx) {
+            const newUrl = prompt("Masukkan URL foto baru untuk carousel aktivitas:", carouselPhotos[idx]);
+            if (newUrl && newUrl.trim() !== "") {
+                carouselPhotos[idx] = newUrl.trim();
+                renderCarousel();
+                showToast("Foto carousel berhasil diperbarui!");
+            }
+        }
+
+        function copyToClipboard(text) {
+            const dummy = document.createElement('textarea');
+            document.body.appendChild(dummy);
+            dummy.value = text;
+            dummy.select();
+            document.execCommand('copy');
+            document.body.removeChild(dummy);
+            showToast("Tautan berhasil disalin ke clipboard!");
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').innerText = msg;
+            toast.classList.remove('opacity-0', 'pointer-events-none');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'pointer-events-none');
+            }, 3000);
+        }
+    </script>
+
+</body></html>
